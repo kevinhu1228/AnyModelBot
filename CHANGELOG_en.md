@@ -4,6 +4,13 @@
 
 This covers changes you'll notice in the app. For older versions, see the [GitHub releases](https://github.com/modelflare-ai/AnyModelBot/releases).
 
+## 0.1.54 - 2026-12-13
+
+### Improvements and fixes
+
+- **3% extra when you top up with crypto:** Top up in the app now lists crypto first and selects it by default. Paying with USDT, USDC or other crypto adds 3% of the amount in credits, on top of the package bonus, and both the amounts and the order summary include it. Crypto payments carry a service fee of about 1% plus network fees and can't be refunded. To pay by card or another method, just pick it.
+- **A broken thumbnail no longer stops the app:** in bots with their own UI, a thumbnail that couldn't be read used to bring the whole app down. Now only that one picture is missing.
+
 ## 0.1.53 - 2026-12-03
 
 ### New

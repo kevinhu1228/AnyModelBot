@@ -4,6 +4,13 @@
 
 Uygulamada fark edeceğin değişiklikler burada. Daha eski sürümler için [GitHub sürümlerine](https://github.com/modelflare-ai/AnyModelBot/releases) bak.
 
+## 0.1.54 - 2026-12-13
+
+### İyileştirmeler ve düzeltmeler
+
+- **Kripto parayla yüklemede %3 fazladan:** uygulamadaki bakiye yükleme artık kripto parayı ilk sırada gösterir ve seçili getirir. USDT, USDC veya başka bir kripto parayla ödersen tutar bonusuna ek olarak tutarın %3'ü kadar fazladan kredi alırsın; tutarlar ve sipariş özeti bunu da içerir. Kripto ödemelerde ayrıca yaklaşık %1 hizmet ücreti ve ağ ücreti alınır, iade yapılmaz. Kartla ya da başka bir yöntemle ödemek için onu seçmen yeterli.
+- **Bozuk bir küçük resim artık uygulamayı durdurmuyor:** kendi çalışma ekranı olan botlarda okunamayan bir küçük resim tüm uygulamayı kapatıyordu. Artık yalnızca o resim görünmez.
+
 ## 0.1.53 - 2026-12-03
 
 ### Yenilikler

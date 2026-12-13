@@ -4,6 +4,13 @@
 
 Aquí se recogen los cambios que notarás en la app. Para versiones anteriores, consulta las [versiones publicadas en GitHub](https://github.com/modelflare-ai/AnyModelBot/releases).
 
+## 0.1.54 - 2026-12-13
+
+### Mejoras y correcciones
+
+- **Un 3 % más al recargar con criptomonedas:** la recarga dentro de la app muestra ahora las criptomonedas en primer lugar y las deja seleccionadas. Si pagas con USDT, USDC u otras, recibes un 3 % más del importe en créditos, además de la bonificación por importe, y tanto los importes como el resumen del pedido lo incluyen. Los pagos con criptomonedas tienen aparte una comisión de servicio de alrededor del 1 % y la comisión de la red, y no se reembolsan. Para pagar con tarjeta u otro método, solo tienes que elegirlo.
+- **Una miniatura dañada ya no detiene la app:** en los bots con su propio espacio de trabajo, una miniatura que no se podía leer cerraba toda la app. Ahora solo deja de verse esa imagen.
+
 ## 0.1.53 - 2026-12-03
 
 ### Novedades
