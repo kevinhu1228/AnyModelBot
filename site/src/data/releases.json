@@ -1,30 +1,30 @@
 {
-  "version": "0.1.53",
-  "publishedAt": "2026-12-04",
+  "version": "0.1.54",
+  "publishedAt": "2026-12-13",
   "platforms": {
     "win-x64": {
-      "url": "https://github.com/modelflare-ai/AnyModelBot/releases/download/v0.1.53/anymodel-bot-0.1.53-win-x64.exe",
-      "sha256": "cff6740c43069b209e68036dbe17177fcb8ff1e47965464c369a23523c3b0022",
+      "url": "https://github.com/modelflare-ai/AnyModelBot/releases/download/v0.1.54/anymodel-bot-0.1.54-win-x64.exe",
+      "sha256": "40796e29d5aeac8ad0c60de80972f91720c4e80cd39e1b77887d428e4a71fe64",
       "sizeMB": 192.8
     },
     "mac-arm64": {
-      "url": "https://github.com/modelflare-ai/AnyModelBot/releases/download/v0.1.53/anymodel-bot-0.1.53-mac-arm64.dmg",
-      "sha256": "9577ee325873e0c731ab1961e43ff47458c93f9ea58f2ad37f18a977e0977b0a",
+      "url": "https://github.com/modelflare-ai/AnyModelBot/releases/download/v0.1.54/anymodel-bot-0.1.54-mac-arm64.dmg",
+      "sha256": "b2d68bc03659c9da5e7ab727a395ddd3cb5997611605c62c2169302693d1977f",
       "sizeMB": 224
     },
     "mac-x64": {
-      "url": "https://github.com/modelflare-ai/AnyModelBot/releases/download/v0.1.53/anymodel-bot-0.1.53-mac-x64.dmg",
-      "sha256": "983f02d70853f95fbad80c673dfc9985a0ce24723f98178e1d8ffaff59aec900",
-      "sizeMB": 232
+      "url": "https://github.com/modelflare-ai/AnyModelBot/releases/download/v0.1.54/anymodel-bot-0.1.54-mac-x64.dmg",
+      "sha256": "1602e85eea7033c11b77b6bddd3f75d3db46b27723235f4f3c682328aa3a4a6e",
+      "sizeMB": 232.1
     },
     "linux-x64": {
-      "url": "https://github.com/modelflare-ai/AnyModelBot/releases/download/v0.1.53/anymodel-bot-0.1.53-linux-x86_64.AppImage",
-      "sha256": "eb6fa8decf93df391274ca0b2a7e89de1374befd5e5ace1ed4cc0841ae01d520",
+      "url": "https://github.com/modelflare-ai/AnyModelBot/releases/download/v0.1.54/anymodel-bot-0.1.54-linux-x86_64.AppImage",
+      "sha256": "7099c81e18c6e5ced0dbedd7748dfee26dc6ea082fe765b77bd0ffa93e8fba18",
       "sizeMB": 209.6
     },
     "docker": {
-      "image": "anymodel-bot",
-      "command": "git clone https://github.com/modelflare-ai/AnyModelBot.git && cd AnyModelBot && git submodule update --init --depth 1 vendor/magpie && docker build -t anymodel-bot . && docker run -d --name amb -p 3600:3600 -v amb-data:/data anymodel-bot"
+      "image": "ghcr.io/modelflare-ai/anymodel-bot:latest",
+      "command": "docker run -d --name amb -p 3600:3600 -v amb-data:/data ghcr.io/modelflare-ai/anymodel-bot:latest"
     }
   }
 }
