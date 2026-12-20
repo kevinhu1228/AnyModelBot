@@ -11,7 +11,10 @@
   </picture>
 </h1>
 
-<p align="center"><b>跑在你自己电脑上的 AI 机器人团队。任意模型，按量付费。</b></p>
+<p align="center">
+  <b>跑在你自己电脑上的 AI 机器人团队。任意模型，按量付费。</b><br>
+  Run open-source AI agents on your desktop and send them tasks from your chat apps.
+</p>
 
 <p align="center">
   <a href="https://anymodel.bot/">官网</a> |

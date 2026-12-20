@@ -11,7 +11,7 @@
   </picture>
 </h1>
 
-<p align="center"><b>A team of AI bots on your own computer. Any model, pay per use.</b></p>
+<p align="center"><b>Run AI agents on your desktop. Give each one a model, a workspace, and a job.</b></p>
 
 <p align="center">
   <a href="https://anymodel.bot/en/">Website</a> |
@@ -55,13 +55,15 @@
 
 # 🤖 AnyModelBot
 
-AnyModelBot is an open-source, multi-model AI assistant that runs on your Windows, macOS, or Linux computer. Build a team of AI agents, each with its own persona, default model, workspace, and memory.
+AnyModelBot is an open-source, multi-model AI assistant for Windows, macOS, and Linux. You can run several AI agents on your computer, each with its own persona, default model, workspace, and memory.
 
-Chat in the app or send tasks from WeChat, Feishu, Telegram, Slack, Discord, or WhatsApp. Bots can read and write files, run commands, and operate your desktop with your permission. They ask before writing outside their workspace.
+Put some meeting notes in a bot's workspace, then ask **“Can you read this week's notes and save a list of action items?”** Send the request in the app or from WeChat, Feishu, Telegram, Slack, Discord, or WhatsApp. The bot can work in the background and reply in the same chat. It can also run commands and operate your desktop with your permission. It asks before writing outside its workspace.
 
-Conversations, memory, files, and API keys are stored on your device. With the [Modelflare](https://modelflare.dev/?utm_source=anymodelbot&utm_campaign=amb_readme) AI API gateway, you can switch between GPT, Claude, Gemini, DeepSeek, and other models with one account and pay as you go. You can also connect directly to providers with your own API keys. AnyModelBot itself has no subscription fee.
+**Choose a model for each task.** Use the [Modelflare](https://modelflare.dev/?utm_source=anymodelbot&utm_campaign=amb_readme) API gateway to switch between GPT, Claude, Gemini, Grok, DeepSeek, Kimi, and GLM with one pay-as-you-go account. You can also [bring your own API keys](#-connect-through-the-modelflare-api-gateway-or-directly-to-a-provider) to connect directly to model providers. AnyModelBot itself has no subscription fee.
 
-Ready to use after install: background tasks, scheduled rules, and items waiting for your OK are built in.
+**Local-first storage.** Conversations, memory, files, and API keys are stored on your device. Model requests include the context needed for the task, such as text from a file you ask the bot to summarize. [See what leaves your device](#-how-it-works--privacy).
+
+Background tasks, scheduled rules, and a queue for approvals are built in.
 
 **0.1.52:** Connect WhatsApp, and voice messages from chat apps reach your bot as text; a new image and video bot, Castaly; continue a Claude Code or Codex session; long conversations remember more. [Changelog](./CHANGELOG_en.md#0152---2026-12-03)
 
@@ -315,7 +317,7 @@ The runtime is built on [DeepSeek Harness](https://github.com/deepseek-ai/deepse
 
 # 🆚 AnyModelBot vs Grok Bot, OpenAI dots and Claude Duet
 
-In the second half of 2026, xAI's [Grok Bot](https://x.ai/bot), OpenAI's [dots](https://openai.com/index/introducing-dots/) and Anthropic's Claude Duet launched one after another. They also work for you in the background, and check in when a decision is yours. AnyModelBot does the same kind of work, in a different way: it is open source, runs on your own device, and works with a wide range of models.
+AnyModelBot is an open-source alternative to [Grok Bot](https://x.ai/bot), [OpenAI dots](https://openai.com/index/introducing-dots/), and Claude Duet. You can run it on your computer or self-host it with Docker. Choose a model for each agent and switch models within a conversation.
 
 | | AnyModelBot | Grok Bot | OpenAI dots | Claude Duet |
 | :--- | :--- | :--- | :--- | :--- |
