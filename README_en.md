@@ -55,9 +55,11 @@
 
 # 🤖 AnyModelBot
 
-AnyModelBot is a team of AI bots for Windows, macOS, and Linux, running on your computer. Each bot has its own persona, default model, workspace, and memory. You can chat in the app, or connect WeChat, Feishu, Telegram, Slack, Discord, or WhatsApp. It can read and write files, run commands, and operate the desktop after you grant permission; it asks before writing outside its workspace.
+AnyModelBot is an open-source, multi-model AI assistant that runs on your Windows, macOS, or Linux computer. Build a team of AI agents, each with its own persona, default model, workspace, and memory.
 
-Conversations, memory, files, and API keys stay on your device. Models can come from [Modelflare](https://modelflare.dev/?utm_source=anymodelbot&utm_campaign=amb_readme) (sign in, pay as you go) or from your own official API keys, sent directly to the provider. AnyModelBot itself has no subscription fee.
+Chat in the app or send tasks from WeChat, Feishu, Telegram, Slack, Discord, or WhatsApp. Bots can read and write files, run commands, and operate your desktop with your permission. They ask before writing outside their workspace.
+
+Conversations, memory, files, and API keys are stored on your device. With the [Modelflare](https://modelflare.dev/?utm_source=anymodelbot&utm_campaign=amb_readme) AI API gateway, you can switch between GPT, Claude, Gemini, DeepSeek, and other models with one account and pay as you go. You can also connect directly to providers with your own API keys. AnyModelBot itself has no subscription fee.
 
 Ready to use after install: background tasks, scheduled rules, and items waiting for your OK are built in.
 
@@ -73,7 +75,7 @@ Ready to use after install: background tasks, scheduled rules, and items waiting
   <img src="docs/assets/modelflare/modelflare-banner-en.webp" width="100%" alt="Modelflare banner: sign up for Modelflare">
 </a>
 
-The easiest way to get models is **[Modelflare](https://modelflare.dev/?utm_source=anymodelbot&utm_campaign=amb_readme)**: sign in and use models, with no separate key to request from each provider (to go straight to a provider, see [Any model](#-any-model-through-modelflare-or-official-apis)). Available models, prices, and current offers are on [Modelflare](https://modelflare.dev/?utm_source=anymodelbot&utm_campaign=amb_readme) and the [price list](https://modelflare.dev/pricing?utm_source=anymodelbot&utm_campaign=amb_readme).
+Sign in to **[Modelflare](https://modelflare.dev/?utm_source=anymodelbot&utm_campaign=amb_readme)** to choose a model. Already have a provider's API key? [Compare the Modelflare gateway with direct API access](#-connect-through-the-modelflare-api-gateway-or-directly-to-a-provider). See [Modelflare](https://modelflare.dev/?utm_source=anymodelbot&utm_campaign=amb_readme) and the [price list](https://modelflare.dev/pricing?utm_source=anymodelbot&utm_campaign=amb_readme) for available models, prices, and current offers.
 
 **Bot credits**: new accounts get Bot credits when they sign up, and Modelflare subscriptions add Bot credits worth 10% of the plan; see Modelflare's site for the current terms. Bot credits are usable only in AnyModelBot. Requests from the app use them first, and Settings → Models shows how much is left.
 
@@ -255,10 +257,12 @@ The runtime is built on [DeepSeek Harness](https://github.com/deepseek-ai/deepse
   <img src="docs/assets/features/media-generation.gif" alt="A bot asks which model to use for an image, the user confirms, and the finished image arrives in the chat as a file and opens in a viewer" width="100%">
 </p>
 
-## 🌐 Any model, through Modelflare or official APIs
+<a id="-any-model-through-modelflare-or-official-apis"></a>
 
-- **Sign in once** and your Modelflare models appear automatically.
-- **Or bring your own official API keys.** OpenAI, Anthropic, Google Gemini, xAI, DeepSeek, Kimi, GLM, Qwen, MiniMax and Mistral are supported. Keys stay on your device, model requests go straight to the provider without passing through Modelflare, and the provider bills you. Image and video generation is only available through Modelflare for now.
+## 🌐 Connect through the Modelflare API gateway or directly to a provider
+
+- **Use one account for multiple providers.** Sign in to see your available models. Modelflare relays each request to the provider you choose and bills you for usage. You don't need to run your own API relay or request a key from each provider.
+- **Connect directly with your own API keys.** In Settings → Models, add a key from OpenAI, Anthropic, Google Gemini, xAI, DeepSeek, Kimi, GLM, Qwen, MiniMax, or Mistral. Keys are stored only on your device. Requests go straight to the provider, who bills you directly. Image and video generation currently require Modelflare.
 - **One picker for everything.** GPT, Claude, Gemini, Grok, DeepSeek, Kimi, GLM and more, each with context length, capability tags and a reference price.
 - **Switch per conversation** or set a default per bot. Background chores such as tidying memory and context hand-offs can use a separate model of their own.
 - **Three API domains.** Choose `modelflare.dev`, `origin.modelflare.dev` or `cf.modelflare.dev` and compare their response times in Settings; AnyModelBot never switches automatically.
@@ -278,7 +282,7 @@ The runtime is built on [DeepSeek Harness](https://github.com/deepseek-ai/deepse
 - **Long chats stay usable.** A context steward compacts or starts a fresh segment with a hand-off summary before the window fills up.
 - **Accounts shared by all bots.** Add WeChat, Feishu, Telegram, Slack, Discord and WhatsApp chat accounts once under Settings › Chat channels. Every bot shares them, and each channel can have several accounts with aliases. Send `/bot name` once in a chat app to talk to a different bot.
 - **Connect apps.** Apps & skills in the avatar menu comes with connectors for Feishu, Tencent Docs, DingTalk, Amap, Yuque, Notion, GitHub, Linear, Atlassian and Canva, and you can add custom MCP connectors (remote servers or local commands). Connect once and every bot can use it by default; narrow it per bot and per tool. Read-only tools run right away, writes ask you first, and deletes or anything sent to other people always ask.
-- **WeChat and Feishu.** Scan a QR code to connect WeChat, or connect a Feishu bot with streaming reply cards. WeChat also carries images and files.
+- **WeChat and Feishu bots.** Scan a QR code to connect WeChat, then send a message asking your bot to organize files in its workspace. You can also send and receive images and files. In Feishu, replies stream into message cards as the bot writes.
 - **Telegram, Slack and Discord.** Paste a token in Settings › Chat channels. No public address needed. Replies appear as they're written, and images and files work both ways. Direct messages only for now, and approvals and questions are answered by text.
 - **WhatsApp.** Scan a QR code with WhatsApp on your phone to link it. No public address needed. Chat with your bot in your "Message yourself" chat, pictures and files included; by default it replies only to you. This isn't an official bot API, and WhatsApp may restrict some accounts.
 - **Voice messages.** Send a voice message on WhatsApp, Telegram, Discord or Slack and the bot gets it as text. WeChat uses the platform's own transcript.

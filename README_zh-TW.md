@@ -57,9 +57,11 @@
 
 # 🤖 AnyModelBot
 
-AnyModelBot 是執行於 Windows / macOS / Linux 上的 AI 機器人團隊。每個機器人有自己的人設、預設模型、工作區和記憶；可在應用程式內聊天，也可連接微信、飛書、Telegram、Slack、Discord、WhatsApp。它能讀寫檔案、執行指令、在授權後操作桌面；要寫到工作區以外，會先問你。
+AnyModelBot 是一款開放原始碼的多模型 AI 助手，在你的 Windows、macOS 或 Linux 電腦上執行。你可以組建自己的 AI 機器人團隊，每個機器人都有自己的人設、預設模型、工作區和記憶。
 
-對話、記憶、檔案和 API Key 留在你的裝置上。模型可走 [Modelflare](https://modelflare.dev/?utm_source=anymodelbot&utm_campaign=amb_readme)（登入後按用量付費），或使用自己的官方 API Key 直連廠商。AnyModelBot 本身沒有訂閱費。
+你可以在應用程式內聊天，也可以從微信、飛書、Telegram、Slack、Discord 或 WhatsApp 指派任務給機器人。機器人能讀寫檔案、執行指令，獲得授權後還能操作桌面。寫入工作區以外的位置前，它會先詢問你。
+
+對話、記憶、檔案和 API Key 都儲存在你的裝置上。透過 [Modelflare](https://modelflare.dev/?utm_source=anymodelbot&utm_campaign=amb_readme) AI API 中轉站，你可以用一個帳號在 GPT、Claude、Gemini 和 DeepSeek 等模型之間切換，依用量付費。你也可以用自己的官方 API Key 直接連線到模型供應商。AnyModelBot 本身沒有訂閱費。
 
 裝好即可用：背景任務、排程規則和待你確認的事項都已內建。
 
@@ -75,7 +77,7 @@ AnyModelBot 是執行於 Windows / macOS / Linux 上的 AI 機器人團隊。每
   <img src="docs/assets/modelflare/modelflare-banner-zh.webp" width="100%" alt="Modelflare 橫幅：點選註冊 Modelflare">
 </a>
 
-最省事的用法是 **[Modelflare](https://modelflare.dev/?utm_source=anymodelbot&utm_campaign=amb_readme)**：登入即可使用模型，不用分別申請各家的 Key（想直連廠商，見[任意模型](#-任意模型通過-modelflare-或官方-api)）。可用模型、價格和目前活動以 [Modelflare](https://modelflare.dev/?utm_source=anymodelbot&utm_campaign=amb_readme) 和 [價格表](https://modelflare.dev/pricing?utm_source=anymodelbot&utm_campaign=amb_readme) 為準。
+登入 **[Modelflare](https://modelflare.dev/?utm_source=anymodelbot&utm_campaign=amb_readme)** 即可選擇模型。已經有供應商的 API Key？[比較中轉站與官方 API 直連](#-透過-modelflare-中轉站或官方-api-連接模型)。可用模型、價格和目前活動以 [Modelflare](https://modelflare.dev/?utm_source=anymodelbot&utm_campaign=amb_readme) 和 [價格表](https://modelflare.dev/pricing?utm_source=anymodelbot&utm_campaign=amb_readme) 為準。
 
 **Bot 額度**：新使用者註冊即送 Bot 額度，訂閱 Modelflare 套餐另送套餐額度 10% 的 Bot 額度，具體以 Modelflare 頁面為準。Bot 額度只能在 AnyModelBot 裡使用，應用程式裡的請求會先用它，剩餘額度可在「設定 → 模型」查看。
 
@@ -257,11 +259,13 @@ npm start          # 本機管理介面：http://127.0.0.1:3600/（首次用終�
   <img src="docs/assets/features/media-generation.gif" alt="機器人生圖前先問用哪個模型，使用者確認後，成圖作為檔案交付到聊天裡，並在看圖視窗中開啟" width="100%">
 </p>
 
-## 🌐 任意模型，通過 Modelflare 或官方 API
+<a id="-任意模型通過-modelflare-或官方-api"></a>
 
-- **登入一次**，你的 Modelflare 模型就會自動出現。
-- **或者用自己的官方 API Key。** 支援 OpenAI、Anthropic、Google Gemini、xAI、DeepSeek、Kimi、GLM、Qwen、MiniMax 和 Mistral。Key 只存在你的裝置上，模型請求直接發給廠商，不經過 Modelflare，費用由廠商收取。生圖和生影片目前只能通過 Modelflare 使用。
-- **一個選擇器，覆寫所有模型。** GPT、Claude、Gemini、Grok、DeepSeek、Kimi、GLM 等，每個都標出上下文長度、能力和參考價。
+## 🌐 透過 Modelflare 中轉站或官方 API 連接模型
+
+- **使用 Modelflare。** 登入後，應用程式會自動列出可用的模型。Modelflare 將請求轉送給對應的模型供應商，統一依用量計費。你無須自行架設中轉站，也不用向每家供應商申請 API Key。
+- **用官方 API Key 直接連線。** 在「設定 → 模型」中新增 OpenAI、Anthropic、Google Gemini、xAI、DeepSeek、Kimi、GLM、Qwen、MiniMax 或 Mistral 的 Key。Key 只儲存在你的裝置上，模型請求會直接送到供應商，不經過 Modelflare，費用由供應商收取。目前只有透過 Modelflare 才能產生圖片和影片。
+- **在同一個選單切換模型。** GPT、Claude、Gemini、Grok、DeepSeek、Kimi、GLM 等模型都會標出上下文長度、能力和參考價。
 - **按對話切換**，也可以給每個機器人設預設模型；記憶整理、上下文交接這類背景小任務，還能單獨指定一個模型。
 - **三個 API 域名。** `modelflare.dev`、`origin.modelflare.dev` 和 `cf.modelflare.dev` 均可選擇；可在設定中測速，AnyModelBot 不會自動切換。
 - **依用量付費。** 錢包餘額、低餘額提醒、每日用量、每個機器人的預算 Key 都內建。AnyModelBot 本身沒有訂閱費。
@@ -280,7 +284,7 @@ npm start          # 本機管理介面：http://127.0.0.1:3600/（首次用終�
 - **長對話也能用下去。** 上下文快滿之前，上下文管家會壓縮，或開一個新段並帶上交接摘要。
 - **帳號全域共用。** 微信、飛書、Telegram、Slack、Discord、WhatsApp 的聊天帳號在「設定 › 聊天管道」裡加一次，所有機器人共用，每個管道可以加多個、起別名。在通訊軟體裡發一次 `/bot 名字` 就換一個機器人聊。
 - **連線應用程式。** 左下角大頭貼選單裡的「應用程式與技能」內建飛書、騰訊文件、釘釘、高德地圖、語雀、Notion、GitHub、Linear、Atlassian、Canva 的連接器，也可以新增自訂 MCP（遠端服務或本機指令）。連一次，預設所有機器人都能用，可以按機器人、按工具收窄。唯讀直接用，寫入先問你，刪除和對外傳送每次都問。
-- **微信和飛書。** 微信掃碼連線，飛書機器人支援串流回覆卡片；微信還能收發圖片和檔案。
+- **微信機器人和飛書機器人。** 用微信掃描 QR Code 連線後，可以傳訊息讓機器人整理工作區裡的檔案，也能收發圖片和檔案。飛書機器人的回覆會在卡片中即時更新。
 - **Telegram、Slack、Discord。** 在 設定 › 聊天管道 裡填 token 連線，不需要公用網路位址；回覆邊寫邊顯示，能收發圖片和檔案。目前只處理單聊，核准和提問回覆文字。
 - **WhatsApp。** 用手機 WhatsApp 掃碼連結，不需要公用網路位址；在「傳訊息給自己」的對話裡和機器人聊，能收發圖片和檔案，預設只回覆你自己。這不是官方的機器人介面，個別帳號可能受到 WhatsApp 限制。
 - **語音訊息。** 在 WhatsApp、Telegram、Discord、Slack 裡傳語音，機器人收到的是轉好的文字；微信用平台內附的轉寫。
